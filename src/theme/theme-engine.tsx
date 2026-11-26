@@ -188,7 +188,7 @@ export default function ThemeEngine() {
         <button type="button" aria-label="Move window, use the arrow keys" onKeyDown={nudge} className={iconButton}>
           <DotsSixVerticalIcon aria-hidden="true" size={18} />
         </button>
-        <Image src="/images/quantel-vision-mark.png" alt="" width={29} height={28} draggable={false} />
+        <Image src="/images/quantel-vision-mark.png" alt="Quantel Vision" width={29} height={28} draggable={false} />
         <p className="min-w-0 flex-1 leading-tight">
           <span id="engine-title" className="block font-semibold">
             Theme engine

@@ -14,7 +14,7 @@ export default function Logo({ sizes, className = "" }: LogoProps) {
       aria-label={business.brand}
       className={`relative block aspect-[800/210] text-logo on-band:text-on-band ${className}`}
     >
-      <Image src="/images/logo/arimex-mark.png" alt="" fill sizes={sizes} />
+      <Image src="/images/logo/arimex-mark.png" alt={business.brand} fill sizes={sizes} />
       <span className="absolute inset-0 bg-current mask-[url(/images/logo/arimex-type.png)] mask-contain mask-no-repeat" />
     </span>
   );

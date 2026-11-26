@@ -88,7 +88,7 @@ export default function GalleryLightbox({ images, startIndex, onClose }: Gallery
               <Image
                 key={images[target].id}
                 src={images[target].src}
-                alt={target === index ? images[target].alt : ""}
+                alt={images[target].alt}
                 fill
                 loading="eager"
                 sizes="(min-width: 40rem) calc(100vw - 10rem), 100vw"
@@ -130,7 +130,7 @@ export default function GalleryLightbox({ images, startIndex, onClose }: Gallery
                   target === index ? "ring-2 ring-on-overlay ring-offset-2 ring-offset-overlay" : "opacity-55 hover:opacity-100"
                 }`}
               >
-                <Image src={image.src} alt="" fill sizes="96px" className="object-cover" />
+                <Image src={image.src} alt={image.alt} fill sizes="96px" className="object-cover" />
               </button>
             </li>
           ))}
