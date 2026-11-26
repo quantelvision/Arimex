@@ -17,9 +17,9 @@ export const business = {
   gstin: "33DGVPP8566G1ZK",
 };
 
-// title up to 50 characters and description up to 90 (Quantel Vision, 10 Nov 2026)
+// title is the brand name alone (Quantel Vision, 26 Nov 2026); description up to 90 characters (10 Nov 2026)
 export const meta = {
-  title: "Pine, Spruce and Wooden Pallets, Chennai | AriMex",
+  title: "Arimex",
   description: "Imported pine and spruce timber, and wooden pallets made to order. Alandur, Chennai.",
   locale: "en_IN",
   language: "en-IN",
