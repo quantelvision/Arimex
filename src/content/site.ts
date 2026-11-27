@@ -12,8 +12,8 @@ export const business = {
   },
   phone: { display: "+91 75501 30234", tel: "+917550130234" },
   whatsapp: "917550130234",
-  // business email set by Quantel Vision on 26 Nov 2026 (open question 4)
-  email: "elaopooja@gmail.com",
+  // business email set by Quantel Vision on 27 Nov 2026 (open question 4)
+  email: "pooja@arimex.in",
   gstin: "33DGVPP8566G1ZK",
 };
 
